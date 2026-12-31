@@ -130,3 +130,17 @@ Cross_Border_Invoice_Anomaly_Screening/
 ## Data and Analysis Notes
 
 The 500-invoice dataset was used for SQL analysis, data validation, and Power BI reporting. The 13 potential audit findings were generated through separate Python-based audit testing scripts, including controlled test scenarios. These findings are illustrative and require further investigation.
+
+## Project Screenshots
+
+### Power BI Dashboard
+![Power BI Dashboard](07_Reports/PowerBI_Dashboard.png)
+
+### Excel Audit Report — Overview
+![Excel Report Top](07_Reports/Excel_Audit_Report_Top.png)
+
+### Excel Audit Report — Analysis
+![Excel Report Middle](07_Reports/Excel_Audit_Report_Middle.png)
+
+### Excel Audit Report — Final Insights
+![Excel Report Bottom](07_Reports/Excel_Audit_Report_Bottom.png)
