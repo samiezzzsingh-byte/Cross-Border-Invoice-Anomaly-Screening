@@ -1,0 +1,2 @@
+invoice_id_1,invoice_id_2,vendor,amount_1,amount_2,currency,amount_difference,invoice_date,risk_level
+TEST9001,TEST9002,Bosch,50000,50200,INR,200,2026-06-10,Medium

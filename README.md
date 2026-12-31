@@ -1,0 +1,132 @@
+# Cross-Border Invoice Anomaly Screening
+
+## Project Overview
+
+This project analyses 500 synthetic cross-border invoices to identify potential financial anomalies, unpaid invoice risks and unusual vendor-related patterns.
+
+The project simulates an audit analytics scenario involving an Indian subsidiary and a German parent company, with transactions denominated in INR and EUR.
+
+The objective is to demonstrate how data analytics can support financial audit procedures, risk identification and business decision-making.
+
+## Business Objectives
+
+- Identify duplicate and near-duplicate invoices.
+- Detect potential invoice splitting.
+- Identify tax calculation mismatches.
+- Examine foreign exchange rate deviations.
+- Identify potential financial year-end cut-off issues.
+- Highlight segregation of duties conflicts.
+- Analyse unpaid invoices and vendor exposure.
+- Prioritise transactions for further investigation.
+
+## Tools and Technologies
+
+- Python
+- Pandas
+- PostgreSQL
+- SQL
+- Microsoft Excel
+- Microsoft Power BI
+- GitHub
+
+## Project Scope
+
+The project covers invoice data preparation, audit testing, SQL-based analysis, Excel reporting and Power BI dashboard development.
+
+**Important:** The dataset is synthetic and the identified findings are illustrative. They are not evidence of actual fraud or misconduct.
+
+## Project Structure
+
+Cross_Border_Invoice_Anomaly_Screening/
+│
+├── 01_Project_Documents/
+├── 02_Data/
+├── 03_Python/
+├── 04_SQL/
+├── 05_Excel/
+├── 06_PowerBI/
+├── 07_Reports/
+├── 08_GitHub/
+└── README.md
+
+## Key Audit Tests
+
+| Control | Audit Test |
+|---|---|
+| R1 | Duplicate Invoice Detection |
+| R2 | Near-Duplicate Invoice Detection |
+| R3 | Invoice Splitting Detection |
+| R6 | Tax Calculation Mismatch |
+| R8 | Foreign Exchange Deviation |
+| R9 | Financial Year-End Cut-off |
+| R11 | Segregation of Duties |
+
+## Key Analysis Results
+
+- Total invoices analysed: 500
+- Unpaid invoices: 179
+- Paid invoices: 172
+- Pending invoices: 149
+- High-priority unpaid invoices: 63
+- Medium-priority unpaid invoices: 38
+- Low-priority unpaid invoices: 78
+- Potential audit findings identified: 13
+
+### Important Observations
+
+- SAP showed the highest unpaid exposure in both INR and EUR.
+- HCL Technologies (INR) had the highest unpaid percentage at 56%.
+- Invoice splitting was the most frequent category in the audit findings.
+- All identified findings require further human review.
+
+## Limitations & Disclaimer
+
+- The dataset contains 500 synthetic invoices, not actual company transactions.
+- Risk thresholds are illustrative and require business validation.
+- Invoice ageing is calculated using invoice dates because due-date information is unavailable.
+- INR and EUR exposures are analysed separately.
+- Potential anomalies do not automatically indicate fraud.
+- Findings require human investigation and supporting documentation.
+- Production implementation would require verified financial records and validated business rules.
+
+## Project Workflow
+
+1. Business problem identification and project planning.
+2. Synthetic invoice dataset creation.
+3. Data cleaning and preparation using Python and Pandas.
+4. Audit testing and anomaly detection using Python.
+5. SQL analysis using PostgreSQL.
+6. Data validation and quality checks.
+7. Excel reporting and dashboard preparation.
+8. Interactive dashboard development using Power BI.
+9. Final audit insights and business recommendations.
+
+## Skills Demonstrated
+
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Python and Pandas
+- SQL queries and window functions (LAG, LEAD, RANK, DENSE_RANK)
+- Financial data analysis
+- Audit analytics and risk identification
+- Data visualisation
+- Business reporting
+- Dashboard development
+- Analytical problem-solving
+
+## Skills Demonstrated
+
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Python and Pandas
+- SQL queries and window functions (LAG, LEAD, RANK, DENSE_RANK)
+- Financial data analysis
+- Audit analytics and risk identification
+- Data visualisation
+- Business reporting
+- Dashboard development
+- Analytical problem-solving
+
+## Data and Analysis Notes
+
+The 500-invoice dataset was used for SQL analysis, data validation, and Power BI reporting. The 13 potential audit findings were generated through separate Python-based audit testing scripts, including controlled test scenarios. These findings are illustrative and require further investigation.

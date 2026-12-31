@@ -1,0 +1,5 @@
+employee,vendor_creation,invoice_approval,payment_processing,sod_conflict
+Rahul,1,1,1,Potential SoD Conflict
+Amit,1,0,0,No Conflict Detected
+Priya,0,1,0,No Conflict Detected
+Neha,0,0,1,No Conflict Detected

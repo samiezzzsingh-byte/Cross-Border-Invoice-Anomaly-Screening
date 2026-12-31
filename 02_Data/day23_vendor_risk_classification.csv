@@ -1,0 +1,21 @@
+vendor,currency,unpaid_invoice_count,unpaid_percentage,total_unpaid_exposure,risk_category
+SAP,INR,12,46.15,3628961,Medium
+HCL Technologies,INR,14,56,3500082,High
+SAP,EUR,12,41.38,3163652,Medium
+Siemens,INR,12,48,3054952,Medium
+HCL Technologies,EUR,10,28.57,2957272,Medium
+Bosch,INR,7,30.43,2641591,Low
+Bosch,EUR,11,39.29,2630625,Medium
+Accenture,INR,10,47.62,2394015,Medium
+Wipro,EUR,10,47.62,2254990,Medium
+Accenture,EUR,7,36.84,2105212,Low
+Siemens,EUR,10,33.33,2094724,Medium
+Tata Consultancy Services,EUR,10,45.45,2074910,Medium
+Infosys,EUR,8,42.11,2074577,Low
+Wipro,INR,8,26.67,2040028,Low
+DHL,INR,9,33.33,1710509,Low
+Capgemini,INR,7,25.93,1583874,Low
+Infosys,INR,7,26.92,1471413,Low
+Tata Consultancy Services,INR,6,27.27,1401157,Low
+DHL,EUR,6,27.27,1277204,Low
+Capgemini,EUR,3,13.04,887731,Low

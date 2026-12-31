@@ -1,0 +1,1 @@
+invoice_id,vendor,amount,currency,invoice_date,tax_rate,tax_amount,gross_amount,payment_status,expected_gross_amount,gross_difference,expected_tax,tax_difference

@@ -1,0 +1,21 @@
+vendor,currency,total_invoices,paid_invoices,unpaid_invoices,pending_invoices
+Accenture,EUR,19,7,7,5
+Accenture,INR,21,6,10,5
+Bosch,EUR,28,11,11,6
+Bosch,INR,23,9,7,7
+Capgemini,EUR,23,13,3,7
+Capgemini,INR,27,11,7,9
+DHL,EUR,22,9,6,7
+DHL,INR,27,11,9,7
+HCL Technologies,EUR,35,10,10,15
+HCL Technologies,INR,25,7,14,4
+Infosys,EUR,19,5,8,6
+Infosys,INR,26,7,7,12
+SAP,EUR,29,12,12,5
+SAP,INR,26,7,12,7
+Siemens,EUR,30,11,10,9
+Siemens,INR,25,6,12,7
+Tata Consultancy Services,EUR,22,6,10,6
+Tata Consultancy Services,INR,22,12,6,4
+Wipro,EUR,21,2,10,9
+Wipro,INR,30,10,8,12

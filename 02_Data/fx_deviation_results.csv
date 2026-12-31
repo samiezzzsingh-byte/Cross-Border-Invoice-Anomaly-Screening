@@ -1,0 +1,3 @@
+invoice_id,vendor,currency,amount,approved_fx_rate,recorded_fx_rate,expected_inr,recorded_inr,fx_difference,deviation_percentage,fx_status
+FX9001,Bosch,EUR,1000,90,95,90000,95000,5000,5.56,Potential FX Deviation
+FX9002,SAP,EUR,2000,90,90,180000,180000,0,0.0,Normal

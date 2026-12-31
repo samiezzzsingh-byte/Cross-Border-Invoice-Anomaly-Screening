@@ -1,0 +1,2 @@
+invoice_id,vendor,amount,currency,invoice_date,tax_rate,tax_amount,expected_tax,tax_difference,risk_level
+TAX9001,Bosch,100000,INR,2026-06-10,18,15000,18000.0,-3000.0,Medium

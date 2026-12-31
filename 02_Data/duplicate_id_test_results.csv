@@ -1,0 +1,3 @@
+invoice_id,vendor,amount,currency,invoice_date,tax_rate,tax_amount,gross_amount,payment_status,expected_gross_amount,gross_difference
+INV2001,SAP,449816,INR,2026-08-29,18,80966.88,530782.88,Pending,530782.88,0.0
+INV2001,SAP,449816,INR,2026-08-29,18,80966.88,530782.88,Pending,530782.88,0.0
