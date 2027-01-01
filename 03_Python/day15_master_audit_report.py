@@ -1,11 +1,13 @@
 
 import pandas as pd
 
+from pathlib import Path
+
 # STEP 1: Create an empty findings list
 
 findings = []
 
-data_folder = "02_Data"
+data_folder = str(Path(__file__).resolve().parent.parent / "02_Data")
 
 
 # STEP 2: R1 - Exact and Business Duplicate Detection
