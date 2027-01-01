@@ -8,6 +8,27 @@ The project simulates an audit analytics scenario involving an Indian subsidiary
 
 The objective is to demonstrate how data analytics can support financial audit procedures, risk identification and business decision-making.
 
+## Projektübersicht (Deutsch)
+
+**Cross-Border Invoice Anomaly Screening – Rechnungsdatenanalyse**
+
+Dieses Projekt demonstriert, wie Datenanalyse zur Identifikation potenzieller Unregelmäßigkeiten in grenzüberschreitenden Rechnungsdaten eingesetzt werden kann.
+
+Der Datensatz umfasst 500 synthetische Rechnungen in EUR und INR und simuliert ein Geschäftsszenario zwischen einer indischen Tochtergesellschaft und einer deutschen Muttergesellschaft.
+
+Für die Analyse wurden folgende Technologien eingesetzt:
+
+- Python und Pandas für Datenbereinigung und Datenaufbereitung
+- PostgreSQL und SQL für Datenanalyse und Risikobewertung
+- Microsoft Excel für Berichte und Pivot-Analysen
+- Microsoft Power BI für interaktive Dashboards
+
+Das Projekt umfasst sieben analytische Kontrollbereiche, darunter Duplikaterkennung, potenzielle Rechnungsaufteilung, Steuerberechnungsabweichungen, Wechselkursabweichungen und Funktionstrennung.
+
+**Ergebnis:** 13 potenzielle Auffälligkeiten wurden identifiziert. Alle Ergebnisse basieren auf synthetischen Daten und erfordern eine weitere fachliche Prüfung.
+
+*Hinweis: Dieses Projekt ist eine Portfolio-Demonstration und keine formelle Wirtschaftsprüfung, Steuerberatung oder rechtliche Compliance-Bestätigung.*
+
 ## Business Objectives
 
 - Identify duplicate and near-duplicate invoices.
