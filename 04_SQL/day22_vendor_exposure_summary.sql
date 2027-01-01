@@ -1,6 +1,6 @@
 SELECT
     currency,
-    COUNT(DISTINCT vendor) AS total_vendors,
+    COUNT(DISTINCT vendor) AS vendors_with_unpaid_invoices,
     COUNT(*) AS total_unpaid_invoices,
     SUM(amount) AS total_unpaid_exposure,
     ROUND(AVG(amount), 2) AS average_unpaid_invoice
