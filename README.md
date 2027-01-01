@@ -37,6 +37,7 @@ The project covers invoice data preparation, audit testing, SQL-based analysis, 
 
 ## Project Structure
 
+
 Cross_Border_Invoice_Anomaly_Screening/
 │
 ├── 01_Project_Documents/
@@ -48,6 +49,7 @@ Cross_Border_Invoice_Anomaly_Screening/
 ├── 07_Reports/
 ├── 08_GitHub/
 └── README.md
+
 
 ## Key Audit Tests
 
