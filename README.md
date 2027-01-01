@@ -134,13 +134,13 @@ The 500-invoice dataset was used for SQL analysis, data validation, and Power BI
 ## Project Screenshots
 
 ### Power BI Dashboard
-![Power BI Dashboard](07_Reports/PowerBI_Dashboard.png)
+![Power BI Dashboard](PowerBI_Dashboard.png)
 
 ### Excel Audit Report — Overview
-![Excel Report Top](07_Reports/Excel_Audit_Report.png.PNG)
+![Excel Report Top](Excel_Audit_Report.png.PNG)
 
 ### Excel Audit Report — Analysis
-![Excel Report Middle](07_Reports/Excel_Audit_Report_Middle.png.PNG)
+![Excel Report Middle](Excel_Audit_Report_Middle.png.PNG)
 
 ### Excel Audit Report — Final Insights
-![Excel Report Bottom](07_Reports/Excel_Audit_Report_Bottom.png.PNG)
+![Excel Report Bottom](Excel_Audit_Report_Bottom.png.PNG)
