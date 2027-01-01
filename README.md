@@ -70,9 +70,9 @@ Cross_Border_Invoice_Anomaly_Screening/
 - Unpaid invoices: 179
 - Paid invoices: 172
 - Pending invoices: 149
-- High-priority unpaid invoices: 64 (as of 2 January 2027)
-- Medium-priority unpaid invoices: 37 (as of 2 January 2027)
-- Low-priority unpaid invoices: 78 (as of 2 January 2027)
+- High-priority unpaid invoices: 63 (Power BI snapshot as of 1 January 2027)
+- Medium-priority unpaid invoices: 38 (Power BI snapshot as of 1 January 2027)
+- Low-priority unpaid invoices: 78 (Power BI snapshot as of 1 January 2027)
 - Potential audit findings identified: 13
 
 ### Important Observations
