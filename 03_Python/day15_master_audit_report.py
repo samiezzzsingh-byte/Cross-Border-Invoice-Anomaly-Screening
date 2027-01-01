@@ -162,6 +162,9 @@ for _, row in df.iterrows():
 
 # STEP 9: Create the master audit report
 
+if not findings:
+    raise ValueError("No audit findings were generated. Check the input CSV files.")
+
 master_report = pd.DataFrame(findings)
 
 output_file = data_folder + "/master_audit_findings.csv"
