@@ -11,8 +11,6 @@ data_folder = "02_Data"
 # STEP 2: R1 - Exact and Business Duplicate Detection
 
 
-# STEP 2: R1 - Business Duplicate Detection
-
 df = pd.read_csv(
     data_folder + "/business_duplicate_results.csv"
 )
