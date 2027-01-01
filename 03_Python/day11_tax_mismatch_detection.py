@@ -95,7 +95,7 @@ test_invoices["tax_difference"] = (
 
 test_mismatches = test_invoices[
     test_invoices["tax_difference"].abs() > 0.01
-]
+].copy()
 
 print("\nTESTING TAX DETECTION")
 
@@ -196,9 +196,15 @@ if len(test_mismatches) > 0:
 
     print(test_mismatches["risk_level"].value_counts())
 
-    print(
-        "\nTotal Tax Difference:",
-        round(test_mismatches["tax_difference"].abs().sum(), 2)
+ print("\nTotal Absolute Tax Difference by Currency:")
+
+print(
+    test_mismatches.assign(
+        absolute_tax_difference=test_mismatches["tax_difference"].abs()
     )
+    .groupby("currency")["absolute_tax_difference"]
+    .sum()
+    .round(2)
+)
 
 print("\nTAX AUDIT SUMMARY GENERATED!")
