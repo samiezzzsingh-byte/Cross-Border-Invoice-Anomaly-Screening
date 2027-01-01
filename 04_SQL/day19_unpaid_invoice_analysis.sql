@@ -1,14 +1,4 @@
-SELECT
-    vendor,
-    currency,
-    COUNT(*) AS unpaid_invoice_count,
-    RANK() OVER (
-        ORDER BY COUNT(*) DESC
-    ) AS vendor_rank
-FROM invoices
-WHERE payment_status = 'Unpaid'
-GROUP BY vendor, currency
-ORDER BY vendor_rank;
+
 
 SELECT
     vendor,
@@ -25,16 +15,18 @@ WHERE payment_status = 'Unpaid'
 GROUP BY vendor, currency
 ORDER BY normal_rank;
 
+-- Find top 5 vendors by unpaid invoices older than 90 days
+
 SELECT
     vendor,
     currency,
-    COUNT(*) AS overdue_invoice_count,
-    SUM(amount) AS total_unpaid_amount
+    COUNT(*) AS invoices_older_than_90_days,
+    SUM(amount) AS unpaid_amount_older_than_90_days
 FROM invoices
 WHERE payment_status = 'Unpaid'
   AND CURRENT_DATE - invoice_date > 90
 GROUP BY vendor, currency
-ORDER BY overdue_invoice_count DESC
+ORDER BY invoices_older_than_90_days DESC
 LIMIT 5;
 
 SELECT
@@ -51,17 +43,6 @@ GROUP BY ageing_bucket
 ORDER BY
     MIN(CURRENT_DATE - invoice_date);
 
-SELECT
-    vendor,
-    currency,
-    COUNT(*) AS overdue_invoice_count,
-    SUM(amount) AS total_unpaid_amount
-FROM invoices
-WHERE payment_status = 'Unpaid'
-  AND CURRENT_DATE - invoice_date > 90
-GROUP BY vendor, currency
-ORDER BY overdue_invoice_count DESC
-LIMIT 5;
 
 WITH ageing_analysis AS (
     SELECT
