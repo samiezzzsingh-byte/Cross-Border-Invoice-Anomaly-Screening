@@ -1,8 +1,14 @@
-Row Labels,Count of control
-Bosch,5
-HCL Technologies,1
-Infosys,1
-SAP,2
-Tata Consultancy Services,2
-Wipro,1
-Grand Total,12
+control,reference,vendor,description,amount,currency,risk_level,review_status
+R1 - Duplicate Detection,INV2001,SAP,Potential duplicate based on invoice business details,449816.0,INR,Not Assigned,Pending Review
+R2 - Near Duplicate Detection,TEST9001 / TEST9002,Bosch,Potential near-duplicate pair; amount difference: 200,50000.0,INR,Medium,Pending Review
+R3 - Invoice Splitting,"SPLIT9001, SPLIT9002, SPLIT9003",Bosch,3 invoices in a 7-day review window,283000.0,INR,Not Assigned,Pending Review
+R3 - Invoice Splitting,"INV2054, INV2262, INV2296",Tata Consultancy Services,3 invoices in a 7-day review window,159403.0,EUR,Not Assigned,Pending Review
+R3 - Invoice Splitting,"INV2085, INV2231",HCL Technologies,2 invoices in a 7-day review window,111573.0,INR,Not Assigned,Pending Review
+R3 - Invoice Splitting,"INV2035, INV2352",Infosys,2 invoices in a 7-day review window,131026.0,INR,Not Assigned,Pending Review
+R3 - Invoice Splitting,"INV2442, INV2457",SAP,2 invoices in a 7-day review window,145791.0,EUR,Not Assigned,Pending Review
+R3 - Invoice Splitting,"INV2065, INV2462",Tata Consultancy Services,2 invoices in a 7-day review window,169961.0,INR,Not Assigned,Pending Review
+R3 - Invoice Splitting,"INV2134, INV2226",Wipro,2 invoices in a 7-day review window,135716.0,INR,Not Assigned,Pending Review
+R6 - Tax Mismatch,TAX9001,Bosch,Tax difference: -3000.0,100000.0,INR,Medium,Pending Review
+R8 - FX Deviation,FX9001,Bosch,FX deviation: 5.56%,1000.0,EUR,Not Assigned,Pending Review
+R9 - Financial Year-End Cut-off,CUT9001,Bosch,Invoice FY 2025-2026 but recorded in FY 2026-2027,150000.0,Not Available,Not Assigned,Pending Review
+R11 - Segregation of Duties,Rahul,Not Applicable,"Employee performs vendor creation, invoice approval and payment processing",,Not Applicable,Not Assigned,Pending Review
