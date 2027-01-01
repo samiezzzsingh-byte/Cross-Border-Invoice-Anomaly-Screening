@@ -1,3 +1,5 @@
+-- 1. Compare previous and next invoices by vendor and currency
+
 SELECT
     invoice_id,
     vendor,
@@ -5,15 +7,15 @@ SELECT
     invoice_date,
     amount,
     LAG(amount) OVER (
-        PARTITION BY vendor,currency
-        ORDER BY invoice_date
+        PARTITION BY vendor, currency
+        ORDER BY invoice_date, invoice_id
     ) AS previous_invoice_amount,
     LEAD(amount) OVER (
-        PARTITION BY vendor
-        ORDER BY invoice_date,invoice_id
+        PARTITION BY vendor, currency
+        ORDER BY invoice_date, invoice_id
     ) AS next_invoice_amount
 FROM invoices
-ORDER BY vendor, invoice_date;
+ORDER BY vendor, currency, invoice_date, invoice_id;
 
 WITH invoice_comparison AS (
     SELECT
@@ -59,7 +61,7 @@ SELECT
 FROM invoices
 WHERE payment_status = 'Unpaid'
 GROUP BY vendor, currency
-ORDER BY COUNT(*) DESC, vendor, currency;
+ORDER BY vendor_rank;
 
 SELECT
     vendor,
@@ -74,7 +76,7 @@ SELECT
 FROM invoices
 WHERE payment_status = 'Unpaid'
 GROUP BY vendor, currency
-ORDER BY COUNT(*) DESC, vendor, currency;
+ORDER BY normal_rank;
 
 SELECT
     CASE
@@ -82,7 +84,7 @@ SELECT
         WHEN CURRENT_DATE - invoice_date <= 60 THEN '31-60 Days'
         WHEN CURRENT_DATE - invoice_date <= 90 THEN '61-90 Days'
         ELSE 'Over 90 Days'
-   END AS invoice_ageing_bucket,
+    END AS ageing_bucket,
     COUNT(*) AS unpaid_invoice_count
 FROM invoices
 WHERE payment_status = 'Unpaid'
@@ -90,16 +92,18 @@ GROUP BY ageing_bucket
 ORDER BY
     MIN(CURRENT_DATE - invoice_date);
 
+-- 6. Find top 5 vendors by unpaid invoices older than 90 days
+
 SELECT
     vendor,
     currency,
-    COUNT(*) AS unpaid_invoice_count_over_90_days,
-SUM(amount) AS unpaid_invoice_amount_over_90_days
+    COUNT(*) AS invoices_older_than_90_days,
+    SUM(amount) AS unpaid_amount_older_than_90_days
 FROM invoices
 WHERE payment_status = 'Unpaid'
   AND CURRENT_DATE - invoice_date > 90
 GROUP BY vendor, currency
-ORDER BY overdue_invoice_count DESC
+ORDER BY invoices_older_than_90_days DESC
 LIMIT 5;
 
 WITH ageing_analysis AS (
@@ -111,7 +115,7 @@ WITH ageing_analysis AS (
             WHEN CURRENT_DATE - invoice_date <= 60 THEN '31-60 Days'
             WHEN CURRENT_DATE - invoice_date <= 90 THEN '61-90 Days'
             ELSE 'Over 90 Days'
-         END AS invoice_ageing_bucket
+        END AS ageing_bucket
     FROM invoices
     WHERE payment_status = 'Unpaid'
 )
@@ -126,5 +130,5 @@ SELECT
         2
     ) AS percentage_of_currency_total
 FROM ageing_analysis
-GROUP BY currency, invoice_ageing_bucket
-ORDER BY currency, invoice_ageing_bucket;
+GROUP BY currency, ageing_bucket
+ORDER BY currency, ageing_bucket;
