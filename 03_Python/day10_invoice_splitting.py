@@ -119,7 +119,7 @@ test_df["invoice_date"] = pd.to_datetime(
 )
 
 test_df = test_df.sort_values(
-    ["vendor", "currency", "invoice_date"]
+    ["vendor", "currency", "invoice_date", "invoice_id"]
 )
 
 splitting_cases = []
@@ -165,7 +165,17 @@ for (vendor, currency), group in test_df.groupby(
 
 # STEP 10: Display improved results
 
-improved_results = pd.DataFrame(splitting_cases)
+improved_results = pd.DataFrame(
+    splitting_cases,
+    columns=[
+        "vendor",
+        "currency",
+        "start_date",
+        "invoice_count",
+        "total_amount",
+        "invoice_ids"
+    ]
+)
 
 if not improved_results.empty:
 
