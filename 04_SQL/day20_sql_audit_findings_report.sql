@@ -1,4 +1,4 @@
--- DAY 20: SQL AUDIT FINDINGS REPORT
+-- DAY 20: SQL AUDIT FINDINGS REPORT 
 -- Test 1: High-value unpaid invoices
 
 SELECT
