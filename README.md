@@ -114,19 +114,6 @@ Cross_Border_Invoice_Anomaly_Screening/
 - Dashboard development
 - Analytical problem-solving
 
-## Skills Demonstrated
-
-- Data cleaning and preprocessing
-- Exploratory data analysis
-- Python and Pandas
-- SQL queries and window functions (LAG, LEAD, RANK, DENSE_RANK)
-- Financial data analysis
-- Audit analytics and risk identification
-- Data visualisation
-- Business reporting
-- Dashboard development
-- Analytical problem-solving
-
 ## Data and Analysis Notes
 
 The 500-invoice dataset was used for SQL analysis, data validation, and Power BI reporting. The 13 potential audit findings were generated through separate Python-based audit testing scripts, including controlled test scenarios. These findings are illustrative and require further investigation.
