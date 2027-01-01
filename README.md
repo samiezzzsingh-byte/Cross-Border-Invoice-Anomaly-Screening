@@ -37,27 +37,19 @@ The project covers invoice data preparation, audit testing, SQL-based analysis, 
 
 ## Project Structure
 
-
+```text
 Cross_Border_Invoice_Anomaly_Screening/
-...
 │
 ├── 01_Project_Documents/
-...
 ├── 02_Data/
-...
 ├── 03_Python/
-...
 ├── 04_SQL/
-...
 ├── 05_Excel/
-...
 ├── 06_PowerBI/
-...
 ├── 07_Reports/
-...
 ├── 08_GitHub/
-...
 └── README.md
+```
 
 
 
