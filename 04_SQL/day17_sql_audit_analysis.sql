@@ -41,14 +41,14 @@ WHERE payment_status = 'Unpaid'
   AND amount > 200000
 ORDER BY amount DESC;
 
--- 6. Count high-value unpaid invoices by vendor
+-- 6. Count high-value unpaid invoices by vendor and currency
 SELECT
     vendor,
     currency,
-    COUNT(*) AS unpaid_invoice_count,
-    SUM(amount) AS unpaid_exposure
+    COUNT(*) AS high_value_unpaid_count,
+    SUM(amount) AS high_value_unpaid_exposure
 FROM invoices
 WHERE payment_status = 'Unpaid'
   AND amount > 200000
 GROUP BY vendor, currency
-ORDER BY unpaid_invoice_count DESC;
+ORDER BY high_value_unpaid_count DESC;
