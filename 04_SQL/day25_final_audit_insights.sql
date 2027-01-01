@@ -1,9 +1,10 @@
+-- 1. Overall invoice and payment status counts
+
 SELECT
     COUNT(*) AS total_invoices,
     COUNT(*) FILTER (WHERE payment_status = 'Paid') AS paid_invoices,
     COUNT(*) FILTER (WHERE payment_status = 'Unpaid') AS unpaid_invoices,
-    COUNT(*) FILTER (WHERE payment_status = 'Pending') AS pending_invoices,
-    ROUND(SUM(amount), 2) AS total_invoice_amount
+    COUNT(*) FILTER (WHERE payment_status = 'Pending') AS pending_invoices
 FROM invoices;
 
 SELECT
