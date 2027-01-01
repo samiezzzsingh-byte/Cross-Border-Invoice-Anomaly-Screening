@@ -59,7 +59,7 @@ SELECT
 FROM invoices
 WHERE payment_status = 'Unpaid'
 GROUP BY vendor, currency
-ORDER BY vendor_rank;
+ORDER BY COUNT(*) DESC, vendor, currency;
 
 SELECT
     vendor,
@@ -74,7 +74,7 @@ SELECT
 FROM invoices
 WHERE payment_status = 'Unpaid'
 GROUP BY vendor, currency
-ORDER BY normal_rank;
+ORDER BY COUNT(*) DESC, vendor, currency;
 
 SELECT
     CASE
