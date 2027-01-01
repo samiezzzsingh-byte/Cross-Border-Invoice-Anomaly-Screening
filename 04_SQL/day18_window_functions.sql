@@ -1,15 +1,16 @@
 SELECT
     invoice_id,
     vendor,
+    currency,
     invoice_date,
     amount,
     LAG(amount) OVER (
-        PARTITION BY vendor
+        PARTITION BY vendor,currency
         ORDER BY invoice_date
     ) AS previous_invoice_amount,
     LEAD(amount) OVER (
         PARTITION BY vendor
-        ORDER BY invoice_date
+        ORDER BY invoice_date,invoice_id
     ) AS next_invoice_amount
 FROM invoices
 ORDER BY vendor, invoice_date;
