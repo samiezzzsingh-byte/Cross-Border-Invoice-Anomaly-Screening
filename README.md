@@ -121,6 +121,8 @@ Cross_Border_Invoice_Anomaly_Screening/
 
 The 500-invoice dataset was used for SQL analysis, data validation, and Power BI reporting. The 13 potential audit findings were generated through separate Python-based audit testing scripts, including controlled test scenarios. These findings are illustrative and require further investigation.
 
+Unpaid invoice priority categories use invoice age as of the query refresh date (`CURRENT_DATE`). Saved SQL and Power BI priority counts are point-in-time outputs and may differ when refreshed on different dates.
+
 ## Project Screenshots
 
 ### Power BI Dashboard
