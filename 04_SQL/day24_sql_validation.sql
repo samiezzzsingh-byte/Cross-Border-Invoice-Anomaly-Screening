@@ -31,11 +31,14 @@ FROM invoices
 WHERE amount <= 0
 ORDER BY amount;
 
+-- 6. Validate supported currencies
+
 SELECT
-    currency,
-    COUNT(*) AS total_invoices
+    invoice_id,
+    currency
 FROM invoices
-GROUP BY currency
+WHERE currency IS NULL
+   OR currency NOT IN ('EUR', 'INR')
 ORDER BY currency;
 
 SELECT
