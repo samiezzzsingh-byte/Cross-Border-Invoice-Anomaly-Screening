@@ -3,6 +3,9 @@ import pandas as pd
 # Load the master audit findings
 findings = pd.read_csv("02_Data/master_audit_findings.csv")
 
+if findings.empty:
+    raise ValueError("Master audit findings file is empty.")
+
 # Display the first 5 findings
 print("AUDIT FINDINGS SUMMARY")
 print("----------------------")
